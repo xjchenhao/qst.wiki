@@ -4,7 +4,7 @@
 
 ###$global-reset()
 对浏览器自带的样式进行初始化。
-> 与normalize模块`$global-normalize()`函数初始化的区别：
+> 与normalize模块$global-normalize()函数初始化的区别：
 
 > * `$global-normalize()`统一了所有浏览器的样式表现，比如：给h1样式统一了font-size、margin;给figure统一了margin样式；等等。但它并不会去初始化ul、li的内外边距。
 > * `$global-reset()`是对各种标签进行初始化，初始化了font-size、margin、padding等等
