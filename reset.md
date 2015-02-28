@@ -10,6 +10,9 @@
 > * `$global-reset()`是对各种标签进行初始化，初始化了font-size、margin、padding等等
 > * `$global-normalize()`适合在正文排版时使用，`$global-reset()`更适合用来做网页初始化。
 
+###$nested-reset()
+对选择器指定的元素内部进行样式重置。
+
 ###$reset-box-model()
 对标签进行初始化内外边距以及边框，比如input标签等
 ```
@@ -23,9 +26,6 @@ input{
   border: 0;
 }
 ```
-
-###$nested-reset()
-对选择器指定的元素内部进行样式重置。
 
 ##其它函数
 
