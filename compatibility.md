@@ -1,4 +1,6 @@
 > 提供基础的兼容性封装。
+  * 如果基础变量`$support-old-ie` 为true时，给低版本ie添加hack。
+  * 根据各浏览器的支持情况添加浏览器前缀([https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties))
 
 ##$inline-block()
 让元素表现为 `display: inline-block` 的状态，IE 6/7 下通过 `zoom: 1` 模拟(基础变量 `$support-old-ie` 为true才生成ie6/7兼容)。
@@ -99,3 +101,66 @@ div {
 }
 ```
 
+##$box-shadow()
+设置元素阴影。默认值为基础变量 `$default-box-shadow`。
+
+```
+div{
+  $box-shadow(1px 1px 1px rgba(0,0,0,.5));
+}
+/*编译后*/
+div {
+  -webkit-box-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+  -moz-box-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+  box-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+}
+```
+
+##$browser-prefix()
+浏览器前缀万金油。传入两个参数，一个属性名、一个属性值，添加各种浏览器前缀。（偷懒做法，不建议使用）
+
+```
+div{
+  $browser-prefix(transform, rotate(45deg));
+}
+/*编译后*/
+div {
+  -webkit-transform: rotate(45deg);
+  -moz-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  -o-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+```
+
+##$transform()
+变换（transform）操作。
+
+```
+div{
+  $transform(rotate(45deg))
+}
+/*编译后*/
+div {
+  -webkit-transform: rotate(45deg);
+  -moz-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  -o-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+```
+
+##$transform-style()
+设定变换是否支持 3D。IE不支持，Opera 15起以`-webkit`前缀方式支持
+
+```
+div{
+  $transform-style(preserve-3d);
+}
+/*编译后*/
+div {
+  -webkit-transform-style: preserve-3d;
+  -moz-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+}
+```
