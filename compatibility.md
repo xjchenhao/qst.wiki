@@ -227,3 +227,68 @@ div {
 }
 ```
 
+##$flex-direction()
+设定伸缩盒布局的排列方向。
+
+```
+div{
+  $flex-direction(row-reverse);
+}
+/*编译后*/
+div {
+  -webkit-flex-direction: row-reverse;
+  -moz-flex-direction: row-reverse;
+  -ms-flex-direction: row-reverse;
+  flex-direction: row-reverse;
+}
+```
+
+##$order()
+设定伸缩盒项目元素的排列次序。
+
+```
+div{
+  $order(1);
+}
+/*编译后*/
+div {
+  -webkit-flex-order: 1;
+  -moz-flex-order: 1;
+  -ms-flex-order: 1;
+  -webkit-order: 1;
+  -moz-order: 1;
+  -ms-order: 1;
+  order: 1;
+}
+```
+
+##$flex()
+设定伸缩盒项目元素的可伸缩程度，用来快速定义 `flex-grow`、`flex-shrink` 和 `flex-basis` 的值。
+
+```
+div{
+  $flex(2 1 600px);
+}
+/*编译后*/
+div {
+  -webkit-flex: 2 1 600px;
+  -moz-flex: 2 1 600px;
+  -ms-flex: 2 1 600px;
+  flex: 2 1 600px;
+}
+```
+
+##$flex-grow()
+设定伸缩盒项目元素的伸展因子。
+
+```
+div{
+  $flex-grow(2);
+}
+/*编译后*/
+div {
+  -webkit-flex-grow: 2;
+  -moz-flex-grow: 2;
+  flex-grow: 2;
+}
+```
