@@ -292,3 +292,47 @@ div {
   flex-grow: 2;
 }
 ```
+
+##$flex-shrink()
+设定伸缩盒项目元素的收缩因子。
+
+```
+div{
+  $flex-shrink(1);
+}
+/*编译后*/
+div {
+  -webkit-flex-shrink: 1;
+  -moz-flex-shrink: 1;
+  flex-shrink: 1;
+}
+```
+
+##$flex-basis()
+设定伸缩盒项目元素的初始主尺寸。
+
+```
+div{
+  $flex-basis(600px);
+}
+/*编译后*/
+div {
+  -webkit-flex-basis: 600px;
+  -moz-flex-basis: 600px;
+  flex-basis: 600px;
+}
+```
+
+##$box-orient()
+用来设定伸缩盒子元素按垂直排列还是水平排列。（box-orient 是老版本伸缩盒规范的属性，建议仅在必要时使用。）
+
+```
+div{
+  $box-orient(horizontal);
+}
+/*编译后*/
+div {
+  -webkit-box-orient: horizontal;
+  -moz-box-orient: horizontal;
+}
+```
