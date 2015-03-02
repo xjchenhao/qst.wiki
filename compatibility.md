@@ -1,6 +1,6 @@
 > 提供基础的兼容性封装。
   * 如果基础变量`$support-old-ie` 为true时，给低版本ie添加hack。
-  * 根据各浏览器的支持情况添加浏览器前缀([https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties))
+  * 根据各浏览器的支持情况添加浏览器前缀([http://caniuse.com/](http://caniuse.com/))
 
 ##$inline-block()
 让元素表现为 `display: inline-block` 的状态，IE 6/7 下通过 `zoom: 1` 模拟(基础变量 `$support-old-ie` 为true才生成ie6/7兼容)。
@@ -164,3 +164,66 @@ div {
   transform-style: preserve-3d;
 }
 ```
+
+##$transform-origin()
+设置动画原点。Opera 15起以`-webkit`前缀方式支持三值语法，之前以`-o`前缀方式支持
+
+```
+div{
+  $transform-origin(25% 75%)
+}
+/*编译后*/
+div {
+  -webkit-transform-origin: 25% 75%;
+  -moz-transform-origin: 25% 75%;
+  -ms-transform-origin: 25% 75%;
+  -o-transform-origin: 25% 75%;
+  transform-origin: 25% 75%;
+}
+```
+
+##$backface-visibility()
+设定3D变换后元素背面是否可见。IE9、Opera 14及以下不支持，Opera 15起以`-webkit`前缀方式支持
+
+```
+div{
+  $backface-visibility(hidden);
+}
+/*编译后*/
+div {
+  -webkit-backface-visibility: hidden;
+  -moz-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+```
+
+##$perspective()
+设定3D变换后元素背面是否可见。IE9、Opera 14及以下不支持，Opera 15起以`-webkit`前缀方式支持
+
+```
+div{
+  $perspective(1500px);
+}
+/*编译后*/
+div {
+  -webkit-perspective: 1500px;
+  -moz-perspective: 1500px;
+  perspective: 1500px;
+}
+```
+
+##$display()
+设置盒子模型。支持：`flex` / `inline-flex` / `box` / `inline-box`。
+
+```
+div{
+  $display(flex);
+}
+/*编译后*/
+div {
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+}
+```
+
