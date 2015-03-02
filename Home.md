@@ -13,6 +13,6 @@
 * [util](https://github.com/xjchenhao/qst/wiki/util)
 * [typography](https://github.com/xjchenhao/qst/wiki/typography)
 * [effects](https://github.com/xjchenhao/qst/wiki/effects)
-* shapes
+* [shapes](https://github.com/xjchenhao/qst/wiki/shapes)
 * oocss
 * adaptive
