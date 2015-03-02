@@ -15,4 +15,4 @@
 * [effects](https://github.com/xjchenhao/qst/wiki/effects)
 * [shapes](https://github.com/xjchenhao/qst/wiki/shapes)
 * oocss
-* adaptive
+* [adaptive](https://github.com/xjchenhao/qst/wiki/adaptive)
