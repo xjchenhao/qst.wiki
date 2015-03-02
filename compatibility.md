@@ -322,17 +322,3 @@ div {
   flex-basis: 600px;
 }
 ```
-
-##$box-orient()
-用来设定伸缩盒子元素按垂直排列还是水平排列。（box-orient 是老版本伸缩盒规范的属性，建议仅在必要时使用。）
-
-```
-div{
-  $box-orient(horizontal);
-}
-/*编译后*/
-div {
-  -webkit-box-orient: horizontal;
-  -moz-box-orient: horizontal;
-}
-```
