@@ -11,7 +11,7 @@
 * [reset](https://github.com/xjchenhao/qst/wiki/reset)
 * [compatibility](https://github.com/xjchenhao/qst/wiki/compatibility)
 * [util](https://github.com/xjchenhao/qst/wiki/util)
-* typography
+* [typography](https://github.com/xjchenhao/qst/wiki/typography)
 * effects
 * shapes
 * oocss
