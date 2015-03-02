@@ -14,5 +14,5 @@
 * [typography](https://github.com/xjchenhao/qst/wiki/typography)
 * [effects](https://github.com/xjchenhao/qst/wiki/effects)
 * [shapes](https://github.com/xjchenhao/qst/wiki/shapes)
-* oocss
+* [oocss](https://github.com/xjchenhao/qst/wiki/oocss)
 * [adaptive](https://github.com/xjchenhao/qst/wiki/adaptive)
