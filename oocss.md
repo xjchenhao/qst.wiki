@@ -7,8 +7,10 @@
 > 总而言之就是把常用的css样式拆分成零件。
 
 ```
-$oocss()
+$oocss();
+
 /*编译后*/
+
 .mid{width:980px;margin:0 auto;}
 .mids{position:absolute;top:0;left:50%;width:980px;margin-left:-490px;}
 .no_txt{overflow:hidden;font-size:0;line-height:0;text-indent:-9999px;}
