@@ -12,7 +12,7 @@
 * [compatibility](https://github.com/xjchenhao/qst/wiki/compatibility)
 * [util](https://github.com/xjchenhao/qst/wiki/util)
 * [typography](https://github.com/xjchenhao/qst/wiki/typography)
-* effects
+* [effects](https://github.com/xjchenhao/qst/wiki/effects)
 * shapes
 * oocss
 * adaptive
